@@ -1,0 +1,2 @@
+# No external dependencies required. Only standard Python libraries are used:
+# json, uuid, datetime, os, unittest
